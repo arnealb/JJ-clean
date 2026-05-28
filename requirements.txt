@@ -1,0 +1,37 @@
+# Microsoft Graph & Auth
+azure-identity>=1.25.2
+azure-keyvault-secrets>=4.8.0
+msgraph-sdk>=1.54.0
+msal>=1.34.0
+
+# MCP server
+mcp==1.26.0
+starlette==0.52.1
+pyyaml>=6.0
+
+# HTTP
+httpx>=0.28.1
+
+# JWT (Salesforce bearer flow)
+PyJWT[cryptography]>=2.8.0
+
+# Document parsing
+python-docx>=1.1.0
+
+# OpenAI (used via agent_framework)
+openai>=2.21.0
+
+# Evaluation / benchmarking
+mlflow>=2.12.0
+openpyxl>=3.1.0
+
+# Microsoft Agent Framework
+# Install from: https://aka.ms/agent-framework
+# pip install agent-framework --extra-index-url <private-feed-url>
+agent-framework>=1.0.0b251120
+agent-framework[azure]==1.0.0rc2
+
+graphrag==3.0.9 
+lancedb
+pandas
+python-dotenv

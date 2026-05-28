@@ -1,0 +1,19 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY config.cfg .
+COPY agents/ agents/
+COPY graph/ graph/
+COPY salesforce/ salesforce/
+COPY smartsales/ smartsales/
+COPY startup.py .
+COPY main_ui.py .
+COPY ui/ ui/
+
+EXPOSE 8090
+
+CMD ["python", "main_ui.py"]

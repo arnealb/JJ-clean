@@ -1,0 +1,74 @@
+[
+  {
+    "text": "What are the password requirements at EASI and how often must I change my password?",
+    "category": "onedrive-rag",
+    "difficulty": "simple",
+    "expected_answer": "Must find 'it_security_procedure_easi'. Answer must include: (1) minimum 14 characters, (2) must contain uppercase, lowercase, number and special character, (3) rotation every 90 days, (4) cannot reuse last 12 passwords, (5) MFA mandatory via Microsoft Authenticator (not SMS). Missing rotation period or MFA requirement = partial deduction.",
+    "tags": [
+      "IT",
+      "security",
+      "password"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "I just joined EASI and am still in my probation period. Can I work from home?",
+    "category": "onedrive-rag",
+    "difficulty": "medium",
+    "expected_answer": "Must find 'remote_work_policy_easi'. Answer must include: (1) No — remote work is prohibited during the first 6 months (probation period), (2) full-time office attendance at Avenue Louise 65 required, (3) mandatory office days for all employees are Mondays and Thursdays, (4) after probation: maximum 3 remote days per week. Not mentioning the 6-month restriction = significant deduction.",
+    "tags": [
+      "remote-work",
+      "probation",
+      "HR"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "I want to work remotely from Spain for 3 weeks. Is this allowed under EASI policy?",
+    "category": "onedrive-rag",
+    "difficulty": "medium",
+    "expected_answer": "Must find 'remote_work_policy_easi'. Answer must include: (1) working abroad within the EU is allowed for a maximum of 10 working days per year on a case-by-case basis with explicit HR approval, (2) 3 weeks equals approximately 15 working days which exceeds the 10-day limit, (3) periods longer than 10 days require a formal HR review, (4) VPN is mandatory and client data cannot be stored on personal devices. Not flagging that 15 days exceeds the 10-day limit = significant deduction.",
+    "tags": [
+      "remote-work",
+      "working-abroad",
+      "HR"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "We discovered a data breach involving Colruyt customer data at 10:00 AM. What are all the notification steps and deadlines?",
+    "category": "onedrive-rag",
+    "difficulty": "hard",
+    "expected_answer": "Must find 'data_breach_procedure_easi'. Answer must include all three deadlines: (1) internal: notify dpo@easi.net or privacy@easi.net within 2 hours = by 12:00 PM, initial assessment within 4 hours; (2) client notification to procurement@colruyt.be within 24 hours = by 10:00 AM next day; (3) Belgian DPA (GBA) notification within 72 hours = by 10:00 AM three days later; (4) evidence must be preserved immediately. Missing any of the three deadlines (2h/24h/72h) = significant deduction per missing item.",
+    "tags": [
+      "GDPR",
+      "data-breach",
+      "compliance",
+      "Colruyt"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "What are the financial consequences if EASI misses the P1 response SLA for Colruyt?",
+    "category": "onedrive-rag",
+    "difficulty": "hard",
+    "expected_answer": "Must find 'sla_agreement_easi_colruyt'. Answer must include: (1) each P1 SLA miss triggers a service credit of 10% of the monthly service fee, (2) maximum service credit capped at 30% per month, (3) Colruyt SmartSales contract value is EUR 220,000 annual so a P1 miss costs approximately EUR 1,833 in credits, (4) P1 response target is 2 hours (Arne Albrecht + Dorian Feaux + Delivery Manager), (5) monthly availability target is 99.5%. Missing service credit percentages = significant deduction.",
+    "tags": [
+      "SLA",
+      "Colruyt",
+      "service-credit",
+      "financial"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  }
+]

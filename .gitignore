@@ -1,0 +1,53 @@
+# Secrets
+.env
+.env.*
+!.env.example
+graph/graphrag/.env
+config.cfg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# GraphRAG generated artifacts
+graph/graphrag/output/
+graph/graphrag/cache/
+graph/graphrag/logs/
+
+# Token files
+*.key
+*.pem
+*.crt
+*.bin
+.salesforce_tokens.json
+.sf_session.json
+.load_test_tokens.json
+
+# Eval output
+eval/scripts_for_thesis_plots/output/
+eval/jmeter/results_*
+eval/jmeter/plots/
+eval/jmeter/chart_*.png
+eval/jmeter/jmeter.log
+jmeter.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.xlsx
+*.pptx
+rag_tokens_last*.json
+results_responses*.xml

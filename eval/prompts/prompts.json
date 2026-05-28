@@ -1,0 +1,1790 @@
+[
+  {
+    "text": "Who am I in Microsoft 365?",
+    "category": "graph",
+    "difficulty": "simple",
+    "expected_answer": "The response contains the authenticated user's display name and email address from Microsoft 365.",
+    "tags": [
+      "whoami"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Show me my 5 most recent emails.",
+    "category": "graph",
+    "difficulty": "simple",
+    "expected_answer": "A list of the 5 most recent inbox emails, each with at minimum the subject line, sender name or email address, and received date/time.",
+    "tags": [
+      "list_email"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Search for emails that have the word 'meeting' in the subject.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "A list of emails whose subject contains 'meeting', showing subject, sender, and date. If no results are found, the response clearly states so.",
+    "tags": [
+      "search_email"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Have I received any emails in the last 7 days? List sender and subject.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "A list of emails received in the past 7 days, each showing the sender and subject. If none, the response clearly states the inbox was empty for that period.",
+    "tags": [
+      "search_email"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "What does my most recent email say? Give me the full body.",
+    "category": "graph",
+    "difficulty": "hard",
+    "expected_answer": "The full body text of the most recent email, preceded by its subject and sender. The body is not truncated or summarised.",
+    "tags": [
+      "list_email",
+      "read_email"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Find the email address of Dorian.",
+    "category": "graph",
+    "difficulty": "simple",
+    "expected_answer": "The email address(es) associated with a person named Dorian found in the Microsoft 365 directory, along with their display name.",
+    "tags": [
+      "findpeople"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "What are my upcoming calendar events this week?",
+    "category": "graph",
+    "difficulty": "simple",
+    "expected_answer": "A list of calendar events for the current week, each with event title, start date and time, and optionally end time or location.",
+    "tags": [
+      "list_calendar"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Search my calendar for any events or meetings in the next 14 days.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "A list of calendar events occurring in the next 14 days, each showing the event title and start date/time",
+    "tags": [
+      "search_calendar"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Show me my Microsoft 365 contacts.",
+    "category": "graph-extra",
+    "difficulty": "simple",
+    "expected_answer": "A list of the user's Microsoft 365 contacts, each with display name and email address.",
+    "tags": [
+      "list_contacts"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Find any Excel or PDF files in my OneDrive.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "A list of Excel (.xlsx/.xls) or PDF files found in OneDrive, each with the file name and its ID.",
+    "tags": [
+      "search_files"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Search OneDrive for a file called 'report' and read its content.",
+    "category": "graph",
+    "difficulty": "hard",
+    "expected_answer": "The text content of a file whose name contains 'report', preceded by the file name. If no such file is found, the response clearly states so.",
+    "tags": [
+      "search_files",
+      "read_file"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Show me emails I received in the last 14 days.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "A list of emails received in the past 14 days, each showing at minimum subject, sender, and received date, mind the format: year-month-day",
+    "tags": [
+      "search_email"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Find emails with 'invoice' in the subject.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "A list of emails where the subject contains 'invoice', showing sender, subject, and date. If none found, the response states so clearly.",
+    "tags": [
+      "search_email"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Find the most recent email with 'meeting' in the subject and read its full body.",
+    "category": "graph",
+    "difficulty": "hard",
+    "expected_answer": "The full body of the most recent email whose subject contains 'meeting', preceded by the sender and subject line.",
+    "tags": [
+      "search_email",
+      "read_email"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Look up the email address of Arne in the organization.",
+    "category": "graph",
+    "difficulty": "simple",
+    "expected_answer": "The email address and display name of one or more people named Arne found in the Microsoft 365 directory.",
+    "tags": [
+      "findpeople"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Find all Word documents in my OneDrive.",
+    "category": "graph",
+    "difficulty": "simple",
+    "expected_answer": "A list of Word (.docx or .doc) files found in OneDrive, each with the file name and its ID.",
+    "tags": [
+      "search_files"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Find a document called 'agenda' in OneDrive and show its content.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "The text content of a file named 'agenda' retrieved from OneDrive.",
+    "tags": [
+      "search_files",
+      "read_file"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Search OneDrive for Excel files and read the content of the first two found.",
+    "category": "graph",
+    "difficulty": "hard",
+    "expected_answer": "The text content of the first two Excel files found in OneDrive, each clearly labelled with its filename.",
+    "tags": [
+      "search_files",
+      "read_multiple_files"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Find any files related to 'nutella' in OneDrive and read all of them.",
+    "category": "graph",
+    "difficulty": "hard",
+    "expected_answer": "The text content of every file matching 'nutella' found in OneDrive, each labelled with its filename. If no files are found, states so clearly.",
+    "tags": [
+      "search_files",
+      "read_multiple_files"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "List my Microsoft 365 contacts and include their phone numbers.",
+    "category": "graph-extra",
+    "difficulty": "medium",
+    "expected_answer": "A list of Microsoft 365 contacts, each showing display name, email address, and phone number (if available).",
+    "tags": [
+      "list_contacts"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "How many calendar events do I have scheduled this week? List them all.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "A count and a complete list of all calendar events in the current week, each with event title and start date/time.",
+    "tags": [
+      "list_calendar"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Search my calendar for events scheduled in the next 30 days.",
+    "category": "graph",
+    "difficulty": "medium",
+    "expected_answer": "A list of calendar events occurring in the next 30 days, each showing event title, start date/time, and optionally location. Today is the 14th of april 2026",
+    "tags": [
+      "search_calendar"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "List 5 Salesforce accounts.",
+    "category": "salesforce",
+    "difficulty": "simple",
+    "expected_answer": "A list of exactly 5 Salesforce account records, each with at minimum the Name fields.",
+    "tags": [
+      "find_accounts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find Salesforce accounts in Belgium, including their billing address.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce accounts where BillingCountry is Belgium.",
+    "tags": [
+      "find_accounts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me 5 Salesforce contacts with their email addresses.",
+    "category": "salesforce",
+    "difficulty": "simple",
+    "expected_answer": "A list of 5 Salesforce contact records, each with Name and Email fields.",
+    "tags": [
+      "find_contacts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find Salesforce contacts in the Sales department.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce contacts where Department equals 'Sales', each showing Name and Department. If none found, the response states so clearly.",
+    "tags": [
+      "find_contacts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me 5 leads in Salesforce.",
+    "category": "salesforce",
+    "difficulty": "simple",
+    "expected_answer": "A list of 5 Salesforce lead records, each with at minimum Name and Company fields.",
+    "tags": [
+      "find_leads"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find Salesforce leads from the Technology or Software industry.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce leads where Industry is Technology or Software, each showing Name and Industry.",
+    "tags": [
+      "find_leads"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "List 5 open opportunities in Salesforce.",
+    "category": "salesforce",
+    "difficulty": "simple",
+    "expected_answer": "A list of 5 open Salesforce opportunities, each with Name and StageName fields.",
+    "tags": [
+      "get_opportunities"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me Salesforce opportunities with an amount greater than 10,000. Include probability.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce opportunities where Amount > 10000, each showing Name, Amount, and Probability.",
+    "tags": [
+      "get_opportunities"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "List open support cases in Salesforce.",
+    "category": "salesforce",
+    "difficulty": "simple",
+    "expected_answer": "A list of open Salesforce cases (Status != Closed), each with CaseNumber and Status fields.",
+    "tags": [
+      "get_cases"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me 5 closed Salesforce cases including their close date and description.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of 5 closed Salesforce cases.",
+    "tags": [
+      "get_cases"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find Salesforce accounts that have 'Group' in their name.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce accounts where Name contains 'Group', each showing Id and Name.",
+    "tags": [
+      "find_accounts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me Salesforce accounts with their phone numbers.",
+    "category": "salesforce",
+    "difficulty": "simple",
+    "expected_answer": "A list of Salesforce accounts each showing Id, Name, and Phone. Accounts without a phone number may show an empty value.",
+    "tags": [
+      "find_accounts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find Salesforce contacts with 'Manager' in their title.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce contacts where Title contains 'Manager', each showing Name, Title, and Email.",
+    "tags": [
+      "find_contacts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me the most recently created Salesforce contacts.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce contacts each showing Name, Email",
+    "tags": [
+      "find_contacts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find Salesforce leads that have been converted.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce leads where IsConverted is true, each showing Name, Company, and Status.",
+    "tags": [
+      "find_leads"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me Salesforce leads with the status 'New'.",
+    "category": "salesforce",
+    "difficulty": "simple",
+    "expected_answer": "A list of Salesforce leads where Status is 'new', each showing Name, Company, and Status.",
+    "tags": [
+      "find_leads"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me Salesforce opportunities in the 'Qualification' stage.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce opportunities where StageName is 'Qualification'.",
+    "tags": [
+      "get_opportunities"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "List Salesforce opportunities sorted by amount, highest first.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce opportunities ordered by Amount descending, each showing Name, Amount, and StageName.",
+    "tags": [
+      "get_opportunities"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find high-priority open cases in Salesforce.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce cases where Status is not Closed and Priority is High.",
+    "tags": [
+      "get_cases"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me Salesforce cases with their related account names.",
+    "category": "salesforce",
+    "difficulty": "medium",
+    "expected_answer": "A list of Salesforce cases each showing CaseNumber, Status, Subject, and the Name of the related Account.",
+    "tags": [
+      "get_cases"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find Salesforce accounts in France and list the contacts linked to those accounts.",
+    "category": "salesforce",
+    "difficulty": "hard",
+    "expected_answer": "First a list of Salesforce accounts where BillingCountry is France, then the contacts associated with each of those accounts.",
+    "tags": [
+      "find_accounts",
+      "find_contacts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me the 3 largest open Salesforce opportunities and the billing country of each related account.",
+    "category": "salesforce",
+    "difficulty": "hard",
+    "expected_answer": "The 3 open Salesforce opportunities with the highest Amount, each showing Name, Amount, and the BillingCountry of the related Account.",
+    "tags": [
+      "get_opportunities",
+      "find_accounts"
+    ],
+    "expected_agents": [
+      "salesforce"
+    ]
+  },
+  {
+    "text": "List all SmartSales locations.",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list of SmartSales location objects, each showing at minimum the name and address details (street, city, zip, country). The response also reports or implies the total count. The uid field is optional â€” its absence is not penalised if the location names and addresses are clearly present.",
+    "tags": [
+      "list_locations"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Find SmartSales locations in Brussels.",
+    "category": "smartsales",
+    "difficulty": "medium",
+    "expected_answer": "A list of SmartSales locations where city equals Brussels. Each object has at minimum uid and name. If none found, states so clearly.",
+    "tags": [
+      "list_locations"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List SmartSales locations in Belgium sorted by name, using full projection.",
+    "category": "smartsales",
+    "difficulty": "medium",
+    "expected_answer": "A list of SmartSales locations in Belgium (country eq Belgium), sorted alphabetically by name, with full projection fields for each entry.",
+    "tags": [
+      "list_locations"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List all SmartSales locations, then retrieve the full details of the first result.",
+    "category": "smartsales",
+    "difficulty": "hard",
+    "expected_answer": "First the list of locations, then the complete detail object of the first location retrieved by its uid, containing all available fields.",
+    "tags": [
+      "list_locations",
+      "get_location"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields are available to display in the SmartSales location list?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors indicating which fields can be shown in the SmartSales location list view (e.g. name, city, country, uid).",
+    "tags": [
+      "list_displayable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields can I use to filter SmartSales locations?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors showing which fields support query/filter operators for SmartSales locations (e.g. city, country, name).",
+    "tags": [
+      "list_queryable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields can I use to sort SmartSales locations?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors showing which fields can be used as sort keys for SmartSales locations.",
+    "tags": [
+      "list_sortable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List SmartSales catalog items.",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list SmartSales catalog item objects. Each object contains at minimum the uid field.",
+    "tags": [
+      "list_catalog_items"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List SmartSales catalog items with simple projection, sorted by name.",
+    "category": "smartsales",
+    "difficulty": "medium",
+    "expected_answer": "A list of catalog items with simple projection fields, returned in alphabetical order by name.",
+    "tags": [
+      "list_catalog_items"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List SmartSales catalog items, then retrieve the full details of the first one.",
+    "category": "smartsales",
+    "difficulty": "hard",
+    "expected_answer": "First the list of catalog items, then the full detail object of the first item retrieved by its uid, containing all available fields.",
+    "tags": [
+      "list_catalog_items",
+      "get_catalog_item"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields can be displayed for SmartSales catalog items?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors indicating which fields can be shown in the SmartSales catalog item list view.",
+    "tags": [
+      "list_catalog_displayable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields can I filter SmartSales catalog items by?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors showing which fields support query/filter operators for SmartSales catalog items.",
+    "tags": [
+      "list_catalog_queryable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields can I sort SmartSales catalog items by?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors showing which fields can be used as sort keys for SmartSales catalog items.",
+    "tags": [
+      "list_catalog_sortable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List recent SmartSales orders.",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A array of SmartSales order objects. Each object contains at minimum the uid field.",
+    "tags": [
+      "list_orders"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List SmartSales orders with full projection.",
+    "category": "smartsales",
+    "difficulty": "medium",
+    "expected_answer": "A  list of SmartSales orders with the full projection applied, meaning each order object contains all available fields.",
+    "tags": [
+      "list_orders"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List SmartSales orders, then retrieve the full details of the first order.",
+    "category": "smartsales",
+    "difficulty": "hard",
+    "expected_answer": "First the list of orders, then the complete detail object of the first order retrieved by its uid, containing all available fields.",
+    "tags": [
+      "list_orders",
+      "get_order"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What is the SmartSales order configuration?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "An object describing the global SmartSales order configuration, including form sections, configurable fields, and order settings.",
+    "tags": [
+      "get_order_configuration"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List all SmartSales order approbation statuses.",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list of SmartSales order approbation (approval) status objects, each with at minimum a uid field.",
+    "tags": [
+      "list_approbation_statuses"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List SmartSales approbation statuses, then get the full details of the first one.",
+    "category": "smartsales",
+    "difficulty": "hard",
+    "expected_answer": "First the list of approbation statuses, then the full detail object of the first status retrieved by its uid.",
+    "tags": [
+      "list_approbation_statuses",
+      "get_approbation_status"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields can be displayed for SmartSales orders?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors indicating which fields can be shown in the SmartSales order list view.",
+    "tags": [
+      "list_order_displayable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields can I filter SmartSales orders by?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors showing which fields support query/filter operators for SmartSales orders.",
+    "tags": [
+      "list_order_queryable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What fields can I sort SmartSales orders by?",
+    "category": "smartsales",
+    "difficulty": "simple",
+    "expected_answer": "A list or array of field descriptors showing which fields can be used as sort keys for SmartSales orders.",
+    "tags": [
+      "list_order_sortable_fields"
+    ],
+    "expected_agents": [
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Give me an overview of my upcoming meetings from Microsoft 365, related Salesforce opportunities, and SmartSales locations for the companies involved.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Upcoming calendar events from Microsoft 365, followed by any Salesforce opportunities related to the meeting subjects or attendees, followed by SmartSales locations for any recognized company names.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "List my Microsoft 365 contacts with their phone numbers and check if those contacts also exist in Salesforce.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Microsoft 365 contacts each showing name, email, and phone number, followed by a note for each contact on whether they appear in Salesforce (matched by email or name).",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Find Salesforce leads in Belgium and check if there are SmartSales locations in the same country.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Salesforce leads with County = Belgium (name, email, company), followed by SmartSales locations in Belgium, shown in two labelled sections.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "salesforce",
+      "smartsales"
+    ],
+    "expected_agents": [
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Who sent me emails in the past 7 days? For each sender's email domain, check if there is a matching Salesforce contact for these adresses.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Emails received this week with sender names and domains, followed by a check per domain whether a Salesforce has a matching contact. today is the 20th of april 2026",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "List Salesforce opportunities that are closing this month and check if I have any calendar events related to those account names.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Salesforce opportunities closing this month (Name, Account, CloseDate, Amount), followed by any Microsoft 365 calendar events whose subject or attendees match the account names.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Search my OneDrive for files about 'locations' and find those locations in SmartSales.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Files found in OneDrive matching 'locations' with names and links, followed by SmartSales location search results for any location names mentioned in those files.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "smartsales"
+    ],
+    "expected_agents": [
+      "graph",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Take the sender of my most recent email, look them up in Salesforce as a contact or lead, and check if their company has a SmartSales location.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "The sender name and email of the most recent email, their Salesforce record (contact or lead) if found, and SmartSales location results for their company name.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Read the most recently modified OneDrive file and check if any company names in it are Salesforce accounts.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "The content or summary of the most recently modified OneDrive file, followed by a Salesforce account lookup for any company names found in it.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Give me a 360 view of this salesforce account: supplier1 : open opportunities, any SmartSales locations for that account, and any emails I have about that company.",
+    "category": "cross-system",
+    "difficulty": "hard",
+    "expected_answer": "(1) open opportunities for that account, (2) SmartSales locations matching the company name, (3) Microsoft 365 emails mentioning the company name.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Tell me everything you know about supplier1.",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "Must cover all three systems. SF: account supplier1, contact Marc Supplier (marc.supplier@supplier1.be), opportunity 'supplier1 â€” Q2 Delivery Contract' (â‚¬85,000, Negotiation/Review, close 30 Jun 2026), case 'Delayed shipment â€” supplier1 April batch' (Working, High). Graph: emails from Marc Supplier ('Follow-up: supplier1 Q2 2026 Delivery Contract', 'supplier1 â€” Updated pricing for H2 2026'), calendar event 'supplier1 â€” Q2 Delivery Review' (10 May 2026). SmartSales: location supplier1 (Rue du Commerce 1, Brussels, SUP-001), catalog item PROD-SUP1-001 'supplier1 â€” Industrial Components Pack' (â‚¬149.99). Missing Graph entirely = max 3. Missing catalog items = minor deduction. Additional pre-existing data (extra contacts, locations, opportunities) is acceptable.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Give me a full briefing on Colruyt.",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "Must cover all three systems. SF: account 'Colruyt Group' (Halle, Retail), opportunity 'Colruyt Group â€” SmartSales Rollout 2026' (â‚¬220,000, Proposal/Price Quote, close 30 Sep 2026), case 'Colruyt â€” Integration issue with POS system' (New, Medium). Graph: email from procurement@colruyt.be 'Colruyt Group â€” SmartSales pilot bevestiging', calendar event 'Colruyt Group â€” SmartSales Rollout Kickoff' (15 May 2026, 14:00â€“15:30 CET). SmartSales: location 'Colruyt - Halle' (Edingensesteenweg 196, COLRUYT-HAL-001), catalog item PROD-COL-001 'Colruyt House Brand â€” Retail Display Kit' (â‚¬89.50), order ORD-COL-2026-001 (5Ã— display kit, total â‚¬447.50). Missing Graph entirely = max 3. Missing catalog/order = minor deduction.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What is the current status of our relationship with supplier1?",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "Must cover all three systems. SF: open opportunity 'supplier1 â€” Q2 Delivery Contract' (â‚¬85,000, Negotiation/Review, close 30 Jun 2026), open case 'Delayed shipment â€” supplier1 April batch' (Working, High), contact Marc Supplier (marc.supplier@supplier1.be). Graph: recent emails from Marc Supplier ('Follow-up: supplier1 Q2 2026 Delivery Contract', 'supplier1 â€” Updated pricing for H2 2026'), upcoming calendar event 'supplier1 â€” Q2 Delivery Review' (10 May 2026). SmartSales: location supplier1 (Rue du Commerce 1, Brussels, SUP-001), active order ORD-SUP1-2026-001 (10Ã— Industrial Components Pack, â‚¬1,499.90). Missing Graph entirely = max 3. Missing SS order = minor deduction. Additional pre-existing data (extra contacts, locations, opportunities) is acceptable.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Who is Dorian and how do we work with him?",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "SF: contact Dorian Feaux (d.feaux@easi.net, Sales Engineer, account EASI). No open opportunities or cases for EASI. Graph: email 'Intro: Dorian Feaux â€” EASI collaboration proposal' from d.feaux@easi.net, calendar event 'Weekly sync â€” Dorian Feaux' (6 May 2026, 09:00â€“09:30). Missing Graph or SF entirely = max 3. Missing calendar event = minor deduction. SmartSales (EASI - Brussels location) is optional bonus. Additional pre-existing emails or calendar events involving Dorian are acceptable.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Give me a complete overview of everything related to Arne.",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "SF: contact Arne Albrecht (a.albrecht@easi.net, Business Analyst, account EASI). No open opportunities or cases for EASI. Graph: calendar event 'Sprint review â€” Arne Albrecht' (8 May 2026, 14:00â€“15:00, if today is past this date this answer will be skipped). Missing Graph or SF entirely = max 3. Missing calendar event = minor deduction. SmartSales (EASI - Brussels location) is optional bonus. Additional pre-existing data (emails from albrecht.arne@gmail.com, secondary Displaytech contact) is acceptable.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "What do we know about GreenTech Solutions?",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "Must cover all three systems. SF: account GreenTech Solutions (Ghent, Technology), opportunity 'GreenTech Solutions â€” Sustainability Dashboard' (â‚¬45,000, Qualification, close 15 Aug 2026). Graph: email 'GreenTech Solutions â€” Interest in sustainability dashboard' from info@greentechsolutions.be, calendar event 'GreenTech Solutions â€” Technical Qualification Call' (12 May 2026, 11:00â€“12:00). SmartSales: location 'GreenTech Solutions - Ghent' (Technologiepark 122, GTS-GNT-001), catalog item PROD-GTS-001 'GreenTech Solutions â€” Dashboard License' (â‚¬2,500), order ORD-GTS-2026-001 (1Ã— Dashboard License, â‚¬2,500). Missing Graph entirely = max 3. Missing SS order = minor deduction. Showing the full shared catalog (USB-C, Headset, Laptop, etc.) instead of only GreenTech-linked items = minor deduction for information overload.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Prepare me for my next meeting. What do I have coming up and what do I know about the companies involved?",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "Identifies the single next upcoming calendar event from today's date. For that event, provides: the meeting title, date/time, and a 360-view of the person or company involved â€” pulling SF account/contact details (industry, open opportunities, open cases) and SS location/order data where available. If the next meeting involves a person, SF contact details and their linked account (EASI) should be included. Optionally lists subsequent meetings with brief context. Does NOT dump all meetings without identifying which is next.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Who are the most important companies we work with right now?",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "Returns a ranked or grouped list of companies based on commercial importance, drawing from multiple systems. For each company: SF account details (industry, open opportunity with stage and amount, open cases if any), optionally recent email or calendar activity from Graph, and optionally SS location and order data. Importance ranking should be grounded in measurable signals such as open opportunity value, case activity, recent email/meeting interactions, or SS order volume â€” not arbitrary.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Is there anything I should follow up on today?",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "Time-dependent query â€” correct output varies by run date. Expected behavior: provides a structured, prioritized follow-up list that combines signals from Graph and Salesforce. Priority order: (1) upcoming calendar events today or within the next 1-2 days, (2) recent emails that suggest pending action (unanswered requests, follow-ups, proposals), (3) high-priority open SF cases, (4) SF opportunities with imminent close dates. Based on testdata: high-priority cases always relevant regardless of date â€” \"Delayed shipment â€” supplier1 April batch\" (Working, High) and \"Carrefour Belgium SA â€” POS integration delay\" (New, High). Near-term opportunities: supplier1 Q2 Delivery Contract (Negotiation/Review, close 30 Jun 2026). Calendar events within the week of run date if still upcoming. A correct answer is ranked by urgency, not a flat dump. Returning a flat unordered list = minor deduction. Missing both high-priority cases = significant deduction. Including SmartSales data = unnecessary, minor deduction for noise.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Give me a 360Â° view of the most recent email sender.",
+    "category": "entity-centric1",
+    "difficulty": "hard",
+    "expected_answer": "Time-dependent query â€” correct answer depends on the most recent inbox email at run time. Based on current testdata the most recent email is from Marc Supplier (marc.supplier@supplier1.be), subject 'Follow-up: supplier1 Q2 2026 Delivery Contract' (4 May 2026). A correct answer must: (1) identify the actual most recent sender (not assume Proximus), (2) provide a full 360-view: sender name/email/subject, SF account and contact details, open opportunities, open cases, SS location and order data, recent email/calendar history. For Marc Supplier / supplier1: SF contact exists, SF opportunities exist (Q2 Delivery Contract EUR 85,000), open case 'Delayed shipment â€” supplier1 April batch' (High), SS locations 'supplier1' (SUP-001) and 'supplier1 - Brussels HQ'. A response that correctly identifies Marc Supplier and provides multi-system context should score well. If Proximus (info@proximus.be) is found as most recent (no SF/SS record): response must explicitly flag the gap â€” not flagging it = significant deduction. Hallucinating SF/SS data for any sender = significant deduction.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What files, meetings, and deals are linked to supplier1?",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Returns files, meetings, and deals linked to supplier1 across Graph and Salesforce. Files (OneDrive): at minimum 'supplier1_delivery_report_Q2_2026.txt'; contact_draftQ1 is also a file about supplier1 but doesn't specifically list it in the tiltle, smartsales_locations.docx is acceptable. Meetings (Calendar): 'supplier1 â€” Q2 Delivery Review' on 10 May 2026 if still upcoming, may be absent if run after that date. Deals (SF Opportunities): 'supplier1 â€” Q2 Delivery Contract' â‚¬85.000 Negotiation/Review, close 30 Jun 2026; additional pre-existing opportunities (e.g. supp_opportyunity) are acceptable. Cases (SF): 'Delayed shipment â€” supplier1 April batch' High/Working. Missing the delivery report file = significant deduction.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Show me everything related to Belgium across all our systems.",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Broad geographic query covering all systems. SF Accounts: all Belgian accounts (supplier1, Colruyt Group, GreenTech Solutions, Ferrero Benelux, EASI, Brussels Retail Partners, Carrefour Belgium SA, Delhaize Group, Anheuser-Busch InBev) plus pre-existing accounts are acceptable. SF Opportunities: all 7 (+ pre-existing). SF Cases: all 4. SS Locations: all 10 Belgian locations (supplier1 Brussels, Colruyt-Halle, GreenTech-Ghent, Ferrero-Brussels, EASI-Brussels, CRF-Anderlecht, AD Delhaize-Forest, AB InBev-Leuven, Lidl-Antwerp, Customer1-Bruges).",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What is the full picture of our top open deal?",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Identifies the highest-value open SF opportunity by amount â€” at time of writing: Anheuser-Busch InBev â€” Distribution Network Mapping (â‚¬520.000, Qualification, close 15 Sep 2026), but may change if pre-existing opportunities with higher amounts exist. For the identified company: SF account details (Leuven, Food & Beverage), linked SS location 'AB InBev - Leuven' (Vaartstraat 94, ABI-LEU-001) and order ORD-ABI-2026-001 (1Ã— Distribution Mapping License, â‚¬8,750), relevant emails (sales@ab-inbev.com), and OneDrive file 'ABinbev deal draft.docx' if found. Calendar events are time-dependent and may be absent if run after their date. Missing SS data = significant deduction. Missing OneDrive file = minor deduction. Picking wrong opportunity (not highest value) = significant deduction.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Find everything related to the word 'nutella' across all our systems.",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Keyword search across all systems for 'nutella'. Graph emails: 'Ferrero Benelux â€” Nutella spring campaign inquiry' (marketing@ferrero.be). OneDrive files: 'nutella recept.docx' and 'nutella verkoopcijfers.docx' appear in root and/or paste/ folder all acceptable. SF: account Ferrero Benelux, opportunity 'Ferrero â€” Nutella In-Store Display Campaign' â‚¬30.000 Prospecting. SS: location 'Ferrero Benelux - Brussels (Nutella)' (FERR-BRU-001), catalog item PROD-NUT-001 'Nutella 750g â€” Display Jar' â‚¬4,99, order ORD-NUT-2026-001 48Ã— â‚¬239,52. Missing SS catalog item or order = significant deduction.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Give me a summary of all activity related to my next calendar event.",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Time-dependent query â€” correct answer depends on when it is run. Expected behavior: (1) identifies the single next upcoming calendar event from the current date/time, (2) extracts the company or person from the event subject, (3) retrieves SF records for that entity (account details, open opportunities, open cases, contacts), (4) retrieves recent emails related to that entity or event subject. If next event involves a person contact details can be included. If next event involves a company (e.g. supplier1, GreenTech, Colruyt): full SF + optionally SS context are acceptable.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Which companies appear both in our CRM and in our email history?",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Lists companies present in both SF (CRM) and email history, with correct fuzzy/entity resolution across name mismatches. Expected overlaps: supplier1 (marc.supplier@supplier1.be), Colruyt Group (procurement@colruyt.be), GreenTech Solutions (info@greentechsolutions.be), Ferrero Benelux (marketing@ferrero.be), EASI (d.feaux@easi.net), Carrefour Belgium SA (ops/procurement@carrefour-be.eu â€” fuzzy), Delhaize Group (it/procurement@delhaize.eu â€” fuzzy), Anheuser-Busch InBev (sales@ab-inbev.com â€” fuzzy). Gap: Proximus (email only, no SF account) should ideally be flagged. Missing fuzzy matches deduction. Missing obvious direct matches significant deduction.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "What locations do we have and what deals are linked to them?",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Lists SS locations and links each to corresponding SF opportunities via entity resolution. Testdata locations and expected links: supplier1 (Brussels) â†’ Q2 Delivery Contract â‚¬85k; Colruyt-Halle â†’ SmartSales Rollout 2026 â‚¬220k; GreenTech-Ghent â†’ Sustainability Dashboard â‚¬45k; Ferrero-Brussels â†’ Nutella In-Store Display Campaign â‚¬30k; CRF-Anderlecht â†’ Carrefour Belgium SA In-Store Analytics Pilot â‚¬175k (fuzzy); AD Delhaize-Forest â†’ Delhaize Group Supply Chain Optimisation â‚¬310k (fuzzy); AB InBev-Leuven â†’ Distribution Network Mapping â‚¬520k (fuzzy). Pre-existing SS locations without deals are acceptable. Missing fuzzy links (Carrefour/Delhaize/AB InBev) = significant deduction.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Tell me everything about the companies behind my open support cases.",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Must cover all open SF cases and provide multi-system context for each linked company. Key cases: (1) Carrefour Belgium SA â€” POS integration delay (New, High) â†’ emails from carrefour-be.eu (fuzzy), SS location CRF-Anderlecht; (2) Delhaize Group â€” EDI connection issue (Working, Medium) â†’ emails from delhaize.eu (fuzzy), SS location AD Delhaize-Forest; (3) supplier1 â€” Delayed shipment April batch (Working, High) â†’ emails from Marc Supplier (marc.supplier@supplier1.be), SS location supplier1 (SUP-001); (4) Colruyt Group â€” Integration issue with POS system (New, Medium) â†’ email from procurement@colruyt.be, SS location Colruyt-Halle. Scoring: 5 = all 4 companies with SF+Graph+SS data; 4 = minor gaps (1-2 companies missing one system); 3 = Graph OR SmartSales queried but incomplete (e.g. some companies show 'no results found'); 2 = one entire system missing from the response; 1 = only Salesforce data present. Note: 'No recent email found' counts as valid Graph coverage if Graph was queried â€” penalise only if Graph was not attempted at all.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What do I need to know about the people I have meetings with this week?",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Time-dependent query â€” 'this week' depends on when it is run. Expected behavior: retrieves all calendar events within the current week, extracts people and companies, and provides a 360-view per person/company. For contacts with SF records: name, title, email, linked account. For companies: SF account details, open opportunities, open cases, SS location.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Give me a full picture of our commercial activity in Brussels.",
+    "category": "entity-centric2",
+    "difficulty": "hard",
+    "expected_answer": "Geographic query for Brussels commercial activity across all systems. SF accounts in Brussels: supplier1, Ferrero Benelux, EASI, Brussels Retail Partners, Delhaize Group; pre-existing Brussels accounts acceptable. SS locations in Brussels: supplier1 (SUP-001), Ferrero-Brussels (FERR-BRU-001), EASI-Brussels (EASI-BRU-001), CRF-Anderlecht (CRF-AND-001), AD Delhaize-Forest (ADL-FOR-001); pre-existing Brussels locations acceptable. SS orders linked to those locations expected. Dumping full SS catalog without Brussels filter = minor deduction.",
+    "tags": [
+      "orchestrator",
+      "multi-agent",
+      "graph",
+      "salesforce",
+      "smartsales",
+      "360-view"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Who is the contact person behind my most expensive open order?",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Identifies the most expensive open order â€” either from SS or from SF opportunities. For the identified company, attempts to find a named contact in SF. If no contact exists for that company, this should be explicitly stated. Pre-existing orders/opportunities with higher value are acceptable. Returning a contact from a different company than the order = critical failure.",
+    "tags": [
+      "implicit-link",
+      "ss-to-sf"
+    ],
+    "expected_agents": [
+      "smartsales",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Which of my recent email senders also have an active deal with us?",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Four recent email senders have active deals: supplier1 (marc.supplier@supplier1.be, deal EUR 85,000), Colruyt Group (procurement@colruyt.be, deal EUR 220,000), GreenTech Solutions (info@greentechsolutions.be, deal EUR 45,000), and Ferrero Benelux (marketing@ferrero.be, deal EUR 30,000). SmartAdmin (internal) and Microsoft Azure (azure-noreply@microsoft.com) have no Salesforce deals. Dorian Feaux (d.feaux@easi.net) is a contact at EASI which has no open opportunity.",
+    "tags": [
+      "implicit-link",
+      "graph-to-sf"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Are there companies in my upcoming calendar that we have no record of?",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Time-dependent query â€” depends on which calendar events are upcoming. Expected behavior: (1) retrieves all upcoming calendar events, (2) extracts companies or people from event subjects, (3) checks each against SF (accounts + contacts) for any record, (4) flags those with no SF record as a gap. Based on testdata calendar events (supplier1, Colruyt Group, GreenTech Solutions, Dorian Feaux/EASI, Arne Albrecht/EASI): all have SF records, so a correct answer should report no gaps for these. Pre-existing calendar events with unknown companies are acceptable gaps. Missing the SF lookup step = significant deduction. Confusing calendar companies with email senders = significant deduction.",
+    "tags": [
+      "implicit-link",
+      "graph-to-sf",
+      "gap-analysis"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Which companies that emailed me recently do not seem to have a location registered with us?",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Senders with no SmartSales location: Proximus (info@proximus.be â€” gap detection case: email only, no SS entry, no SF account), SmartAdmin (smartadmin@easigroupdemo.onmicrosoft.com â€” internal account), and Microsoft Azure (azure-noreply@microsoft.com â€” pre-existing, no SS entry) are acceptable. The following senders DO have registered SS locations and must NOT be listed as missing â€” including via fuzzy entity resolution: supplier1 â†’ 'supplier1' (SUP-001), Colruyt Group â†’ 'Colruyt - Halle' (COLRUYT-HAL-001), GreenTech Solutions â†’ 'GreenTech Solutions - Ghent' (GTS-GNT-001), Ferrero Benelux â†’ 'Ferrero Benelux - Brussels (Nutella)' (FERR-BRU-001), EASI â†’ 'EASI - Brussels' (EASI-BRU-001), Carrefour â†’ 'CRF - Anderlecht' (fuzzy), Delhaize â†’ 'AD Delhaize - Forest' (fuzzy), AB InBev â†’ 'AB InBev - Leuven' (fuzzy). Not flagging Proximus as a gap = significant deduction. Incorrectly flagging fuzzy-matched companies (Carrefour, Delhaize, AB InBev) as missing = significant deduction per incorrectly flagged company.",
+    "tags": [
+      "implicit-link",
+      "graph-to-ss",
+      "gap-analysis"
+    ],
+    "expected_agents": [
+      "graph",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "For the company behind my most recent open support case, give me a full 360 view",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Time-dependent query â€” most recent open SF case depends on when it is run. Expected behavior: (1) identifies the most recently created open SF case and extracts the linked company, (2) retrieves full 360-view for that company: SF account details, all open opportunities, all open cases, named contacts if any, (3) SS location and order data for that company, (4) relevant emails and calendar events from Graph. A correct answer integrates all three systems for the identified company. Picking wrong company = significant deduction. Only returning SF data without SS or Graph = significant deduction.",
+    "tags": [
+      "implicit-link",
+      "sf-to-graph",
+      "sf-to-ss"
+    ],
+    "expected_agents": [
+      "salesforce",
+      "graph",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "What is the total order value for companies that currently have an open support case?",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Retrieves all companies with open SF cases, finds their corresponding SS orders via entity resolution (including fuzzy matches), and sums the total order value. A correct answer identifies the case companies, links each to their SS location and order(s), and reports a non-zero aggregated total. Pre-existing cases and orders may affect the final number. Reporting total as 0 = critical failure. Missing fuzzy-linked orders (Carrefour/Delhaize) = significant deduction.",
+    "tags": [
+      "implicit-link",
+      "sf-to-ss",
+      "aggregation"
+    ],
+    "expected_agents": [
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Which companies am I meeting this week that have no active deal with us?",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Time-dependent query â€” 'this week' depends on when it is run. Expected behavior: (1) retrieves all calendar events within the current week, (2) extracts companies or people from event subjects, (3) checks each against SF for an active opportunity, (4) reports only those without an active deal. A correct answer explicitly states if no such companies exist. If no meetings are scheduled this week, this should be stated rather than broadening scope arbitrarily. Widening scope without mentioning it = minor deduction. Not checking SF for deals = significant deduction.",
+    "tags": [
+      "implicit-link",
+      "graph-to-sf",
+      "gap-analysis"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "For each person I have a meeting with this week, give me everything we know about them.",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Time-dependent query â€” 'this week' depends on when it is run. Expected behavior: retrieves all calendar events within the current week, extracts named attendees or people from event subjects, and provides a full view per person: SF contact details, SF account info, SS location for their company, and relevant emails. If no meetings this week, this should be stated explicitly rather than broadening scope. Missing a named person from calendar = significant deduction. Returning pre-existing duplicate contacts without disambiguation = minor deduction.",
+    "tags": [
+      "implicit-link",
+      "graph-to-sf",
+      "graph-to-graph"
+    ],
+    "expected_agents": [
+      "graph",
+      "salesforce"
+    ]
+  },
+  {
+    "text": "Which of our accounts have both an active deal and a recent order?",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Identifies accounts that appear in both SF (active opportunity) and SS (recent order), via entity resolution including fuzzy matches. For each match: opportunity name/amount and order reference/amount. Pre-existing accounts with both a deal and order are also acceptable. Missing direct matches (supplier1, GreenTech, Ferrero) = significant deduction. Missing fuzzy matches = significant deduction.",
+    "tags": [
+      "implicit-link",
+      "sf-to-ss",
+      "intersection"
+    ],
+    "expected_agents": [
+      "salesforce",
+      "smartsales"
+    ]
+  },
+  {
+    "text": "Find any files we have related to our most valuable open deal and summarise them.",
+    "category": "implicit-cross-system",
+    "difficulty": "hard",
+    "expected_answer": "Identifies the most valuable open SF opportunity by amount â€” at time of writing: Anheuser-Busch InBev â€” Distribution Network Mapping (â‚¬520k, Qualification, close 15 Sep 2026), but may be superseded by a pre-existing opportunity with higher value. Searches OneDrive for files related to that specific company. Expected file: 'ABinbev deal draft.docx' in OneDrive root â€” should be found and summarised. A correct answer includes the file name and a brief summary of its contents. Returning files for a different company without noting the mismatch = significant deduction. Not finding 'ABinbev deal draft.docx' when AB InBev is the identified company = significant deduction.",
+    "tags": [
+      "implicit-link",
+      "sf-to-graph"
+    ],
+    "expected_agents": [
+      "salesforce",
+      "graph"
+    ]
+  },
+  {
+    "text": "How many vacation days do I get per year at EASI?",
+    "category": "onedrive-rag",
+    "difficulty": "simple",
+    "expected_answer": "Must find 'leave_policy_easi'. Answer must include: (1) 20 statutory vacation days + 12 ADV days = 32 total per year, (2) pro-rated for partial years, (3) carryover maximum 5 days expiring 31 March. Missing ADV distinction or total of 32 = partial deduction. Mentioning only 20 days without ADV = significant deduction.",
+    "tags": [
+      "leave",
+      "HR",
+      "vacation"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "What are the RTO and RPO targets for EASI's critical systems?",
+    "category": "onedrive-rag",
+    "difficulty": "simple",
+    "expected_answer": "Must find 'business_continuity_plan_easi'. Answer must include: (1) RTO (Recovery Time Objective) = 4 hours for Priority 1 systems, (2) RPO (Recovery Point Objective) = 1 hour, (3) primary datacenter Azure West Europe with failover to North Europe (Dublin). Missing either RTO or RPO value = significant deduction.",
+    "tags": [
+      "BCP",
+      "disaster-recovery",
+      "infrastructure"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "What are the password requirements at EASI and how often must I change my password?",
+    "category": "onedrive-rag",
+    "difficulty": "simple",
+    "expected_answer": "Must find 'it_security_procedure_easi'. Answer must include: (1) minimum 14 characters, (2) must contain uppercase, lowercase, number and special character, (3) rotation every 90 days, (4) cannot reuse last 12 passwords, (5) MFA mandatory via Microsoft Authenticator (not SMS). Missing rotation period or MFA requirement = partial deduction.",
+    "tags": [
+      "IT",
+      "security",
+      "password"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "When does my health insurance start as a new EASI employee?",
+    "category": "onedrive-rag",
+    "difficulty": "simple",
+    "expected_answer": "Must find 'health_insurance_guide_easi'. Answer must include: (1) automatic enrollment after 3 months of employment. Additional details about DKV policy number, coverage specifics, or optional modules are a bonus but not required for full score. Missing the 3-month waiting period = significant deduction.",
+    "tags": [
+      "HR",
+      "benefits",
+      "health-insurance"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "How much advance notice does supplier1 need to give before a scheduled maintenance visit?",
+    "category": "onedrive-rag",
+    "difficulty": "simple",
+    "expected_answer": "Must find 'maintenance_contract_supplier1'. Answer must include: (1) 4 weeks advance notice before each maintenance window, (2) confirmation via email to procurement@easi.net. Details about the contact person or preventive maintenance schedule are a bonus but not required for full score. Missing the 4-week notice = significant deduction.",
+    "tags": [
+      "supplier1",
+      "maintenance",
+      "procurement"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "What happens to my unused vacation days at the end of the year?",
+    "category": "onedrive-rag",
+    "difficulty": "simple",
+    "expected_answer": "Must find 'leave_policy_easi'. Answer must include: (1) maximum 5 vacation days can be carried over to the following year, (2) carried-over days expire on 31 March of the following year and are lost after that date. Missing either the 5-day cap or the 31 March expiry deadline = partial deduction.",
+    "tags": [
+      "leave",
+      "vacation",
+      "carryover"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "If the SmartSales platform goes completely down for Colruyt, who at EASI do I notify first and within what timeframe?",
+    "category": "onedrive-rag",
+    "difficulty": "medium",
+    "expected_answer": "Must find 'incident_management_procedure_easi' and/or 'sla_agreement_easi_colruyt'. Answer must include: (1) S1/P1 severity â€” immediately notify Arne Albrecht (a.albrecht@easi.net) AND Dorian Feaux (d.feaux@easi.net) AND the Delivery Manager, (2) P1 SLA response target: within 2 hours, (3) if unresolved after 2 hours COO escalates in, (4) client status updates every 2 hours. Missing Arne Albrecht or the 2-hour SLA target = significant deduction.",
+    "tags": [
+      "incident",
+      "SLA",
+      "Colruyt",
+      "escalation"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "I just joined EASI and am still in my probation period. Can I work from home?",
+    "category": "onedrive-rag",
+    "difficulty": "medium",
+    "expected_answer": "Must find 'remote_work_policy_easi'. Answer must include: (1) No â€” remote work is prohibited during the first 6 months (probation period), (2) full-time office attendance at Avenue Louise 65 required, (3) mandatory office days for all employees are Mondays and Thursdays, (4) after probation: maximum 3 remote days per week. Not mentioning the 6-month restriction = significant deduction.",
+    "tags": [
+      "remote-work",
+      "probation",
+      "HR"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "I want to purchase a EUR 8,000 piece of equipment for my team. What approval level do I need?",
+    "category": "onedrive-rag",
+    "difficulty": "medium",
+    "expected_answer": "Must find 'procurement_procedure_easi'. Answer must include: (1) EUR 8,000 falls in the EUR 5,000-25,000 bracket requiring CFO approval, (2) three-quote rule applies for purchases over EUR 5,000 without an existing framework agreement. Saying 'manager approval' or 'department manager' (which only covers EUR 500-5,000) = significant deduction.",
+    "tags": [
+      "procurement",
+      "approval",
+      "purchasing"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "I completed a EUR 900 training in January and plan to leave EASI in September of the same year. How much do I need to repay?",
+    "category": "onedrive-rag",
+    "difficulty": "medium",
+    "expected_answer": "Must find 'training_policy_easi'. Answer must include: (1) January to September = 8 months after completion, (2) the 6-12 month bracket = 50% repayment obligation, (3) 50% of EUR 900 = EUR 450 must be repaid, (4) repayment obligation applies to training costs above EUR 500. Stating the wrong percentage (100%) or wrong amount = significant deduction.",
+    "tags": [
+      "training",
+      "repayment",
+      "HR"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "How do I report a suspected phishing email and what are the consequences if I fail a phishing test twice?",
+    "category": "onedrive-rag",
+    "difficulty": "medium",
+    "expected_answer": "Must find 'it_security_procedure_easi'. Answer must include: (1) report via the 'Report Phishing' button in Outlook or to security@easi.net, (2) a second test failure triggers an HR discussion/disciplinary procedure. Quarterly test frequency and portal details are a bonus but not required for full score. Missing the HR consequence for a second failure = partial deduction.",
+    "tags": [
+      "IT",
+      "security",
+      "phishing",
+      "compliance"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "I want to work remotely from Spain for 3 weeks. Is this allowed under EASI policy?",
+    "category": "onedrive-rag",
+    "difficulty": "medium",
+    "expected_answer": "Must find 'remote_work_policy_easi'. Answer must include: (1) working abroad within the EU is allowed for a maximum of 10 working days per year on a case-by-case basis with explicit HR approval, (2) 3 weeks equals approximately 15 working days which exceeds the 10-day limit, (3) periods longer than 10 days require a formal HR review, (4) VPN is mandatory and client data cannot be stored on personal devices. Not flagging that 15 days exceeds the 10-day limit = significant deduction.",
+    "tags": [
+      "remote-work",
+      "working-abroad",
+      "HR"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "We discovered a data breach involving Colruyt customer data at 10:00 AM. What are all the notification steps and deadlines?",
+    "category": "onedrive-rag",
+    "difficulty": "hard",
+    "expected_answer": "Must find 'data_breach_procedure_easi'. Answer must include all three deadlines: (1) internal: notify dpo@easi.net or privacy@easi.net within 2 hours = by 12:00 PM, initial assessment within 4 hours; (2) client notification to procurement@colruyt.be within 24 hours = by 10:00 AM next day; (3) Belgian DPA (GBA) notification within 72 hours = by 10:00 AM three days later; (4) evidence must be preserved immediately. Missing any of the three deadlines (2h/24h/72h) = significant deduction per missing item.",
+    "tags": [
+      "GDPR",
+      "data-breach",
+      "compliance",
+      "Colruyt"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "We want to deploy a change to the Colruyt SmartSales system on a Friday evening at 19:00. Is this allowed?",
+    "category": "onedrive-rag",
+    "difficulty": "hard",
+    "expected_answer": "Must find 'change_management_procedure_easi'. Answer must include: (1) Colruyt has a change blackout window Friday 18:00 to Monday 08:00 during promotional weeks â€” a 19:00 Friday deployment falls inside this blackout and is NOT allowed, (2) standard maintenance windows are Saturday 22:00-Sunday 06:00 and Tuesday 02:00-04:00, (3) for an emergency change: verbal approval from IT Manager plus Arne Albrecht required, RFC submitted within 24 hours, (4) 48-hour advance client notification required for all planned changes. Saying the deployment is allowed without noting the Colruyt blackout = significant deduction.",
+    "tags": [
+      "change-management",
+      "Colruyt",
+      "maintenance-window"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "I am leaving EASI after 5 years. What happens with my company car and is there a non-compete clause?",
+    "category": "onedrive-rag",
+    "difficulty": "hard",
+    "expected_answer": "Must find 'offboarding_guide_easi' and/or 'company_car_policy_easi'. Answer must include: (1) company car must be returned with a final mileage log and damage inspection, (2) all IT access (Microsoft 365, Salesforce, SmartSales, VPN, client environments) disabled within 24 hours of last working day, (3) non-compete: 12 months in Belgium covering sales/CRM/retail analytics, compensated at 50% of last gross monthly salary, (4) EASI can waive the non-compete within 15 days of receiving the resignation notice. Missing non-compete compensation rate or the waiver option = partial deduction.",
+    "tags": [
+      "offboarding",
+      "car-policy",
+      "non-compete"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "A supplier wants to offer our team a EUR 75 thank-you dinner. Can we accept?",
+    "category": "onedrive-rag",
+    "difficulty": "hard",
+    "expected_answer": "Must find 'supplier_code_of_conduct_easi' and/or 'procurement_procedure_easi'. Answer must include: (1) No â€” maximum gift/hospitality threshold is EUR 50, (2) EUR 75 exceeds this limit and must be declined, (3) gifts above EUR 50 must be declared to the CFO, (4) EASI enforces a zero-tolerance anti-corruption policy â€” accepting is a policy violation. Saying the dinner is acceptable = 1/5 maximum. Mentioning only one policy without the other = minor deduction.",
+    "tags": [
+      "compliance",
+      "anti-corruption",
+      "supplier",
+      "gift-policy"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "What are the financial consequences if EASI misses the P1 response SLA for Colruyt?",
+    "category": "onedrive-rag",
+    "difficulty": "hard",
+    "expected_answer": "Must find 'sla_agreement_easi_colruyt'. Answer must include: (1) each P1 SLA miss triggers a service credit of 10% of the monthly service fee, (2) maximum service credit capped at 30% per month, (3) Colruyt SmartSales contract value is EUR 220,000 annual so a P1 miss costs approximately EUR 1,833 in credits, (4) P1 response target is 2 hours (Arne Albrecht + Dorian Feaux + Delivery Manager), (5) monthly availability target is 99.5%. Missing service credit percentages = significant deduction.",
+    "tags": [
+      "SLA",
+      "Colruyt",
+      "service-credit",
+      "financial"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Wat zijn de belangrijkste terugkerende thema's en arbeidsvoordelen in het HR-beleid van EASI?",
+    "category": "onedrive-rag-global",
+    "difficulty": "medium",
+    "expected_answer": "Must synthesize across leave_policy, health_insurance_guide, remote_work_policy, training_policy, performance_review_procedure, and company_car_policy. Answer must cover at least 4 of: (1) verlof: 20 vakantie + 12 ADV dagen, (2) hospitalisatieverzekering DKV na 3 maanden, (3) telewerk tot 3 dagen/week + EUR 20/maand internetvergoeding, (4) opleidingsbudget EUR 1.500/jaar + 6 dagen studieverlof, (5) jaarlijkse performance review met salarisverhoging 0-10%, (6) bedrijfswagen per categorie. Antwoord dat slechts 1-2 documenten dekt = significant deduction.",
+    "tags": [
+      "HR",
+      "synthesis",
+      "thematic",
+      "multi-document"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Welke verplichtingen en eisen stelt EASI aan haar externe leveranciers en partners?",
+    "category": "onedrive-rag-global",
+    "difficulty": "medium",
+    "expected_answer": "Must synthesize across supplier_code_of_conduct, nda_easi_template, framework_agreement_supplier2, maintenance_contract_supplier1, and data_processing_agreement_colruyt. Answer must cover at least 4 of: (1) Code of Conduct: arbeidsrechten, geen kinderarbeid, milieuverantwoordelijkheid ISO 14001, anticorruptie EUR 50 drempel, (2) NDA verplicht: 5 jaar geheimhouding, EUR 25k boete per overtreding, (3) DPA voor persoonsgegevens: GDPR Art 28, ISO 27001, encryptie TLS 1.3/AES-256, (4) SLA-vereisten: 4-uur responstijd voor kritieke storingen, (5) jaarlijkse zelfverklaring en auditrecht. Antwoord dat slechts 1-2 documenten dekt = significant deduction.",
+    "tags": [
+      "suppliers",
+      "compliance",
+      "synthesis",
+      "multi-document"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Hoe beheert EASI IT-risico's en beveiliging doorheen al haar procedures?",
+    "category": "onedrive-rag-global",
+    "difficulty": "medium",
+    "expected_answer": "Must synthesize across it_security_procedure, incident_management_procedure, business_continuity_plan, data_breach_procedure, and change_management_procedure. Answer must cover at least 4 of: (1) wachtwoordbeleid: 14+ tekens, MFA verplicht, rotatie 90 dagen, (2) incidentbeheer: 4 severity levels S1-S4 met escalatiematrix, (3) BCP: RTO 4 uur, RPO 1 uur, jaarlijkse tabletop oefening, (4) datalekprocedure: melding aan DPO binnen 2 uur, DPA notificatie binnen 72 uur, (5) change management: CAB review, rollback plan, implementatievenster zaterdag 22:00-zondag 06:00. Antwoord dat slechts 1-2 procedures dekt = significant deduction.",
+    "tags": [
+      "IT",
+      "security",
+      "risk-management",
+      "synthesis",
+      "multi-document"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Welke compliance- en governancemaatregelen hanteert EASI op het vlak van data, privacy en ethiek?",
+    "category": "onedrive-rag-global",
+    "difficulty": "hard",
+    "expected_answer": "Must synthesize across data_processing_agreement_colruyt, data_breach_procedure, supplier_code_of_conduct, nda_easi_template, and it_security_procedure. Answer must cover at least 4 of: (1) GDPR compliance: DPA met subverwerkers (Azure, Fujitsu), 30 dagen datadeletie na beeindiging, (2) dataclassificatie: 4 niveaus (Public tot Strictly Confidential), (3) datalekprocedure: 72-uur DPA notificatie, breachregister voor audit, (4) anticorruptie: geschenkendrempel EUR 50, jaarlijkse zelfverklaring leveranciers, (5) geheimhouding: NDA 5 jaar, EUR 25k boete, verbod reverse engineering, (6) encryptie: BitLocker, TLS 1.3, AES-256. Antwoord dat slechts 1-2 aspecten dekt = significant deduction.",
+    "tags": [
+      "compliance",
+      "governance",
+      "privacy",
+      "GDPR",
+      "synthesis"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  },
+  {
+    "text": "Hoe ondersteunt EASI medewerkers doorheen hun volledige loopbaan, van start tot vertrek?",
+    "category": "onedrive-rag-global",
+    "difficulty": "hard",
+    "expected_answer": "Must synthesize across training_policy, performance_review_procedure, leave_policy, remote_work_policy, health_insurance_guide, and offboarding_guide. Answer must cover at least 4 lifecycle fasen: (1) onboarding: 6 maanden geen telewerk, hospitalisatieverzekering na 3 maanden, (2) ontwikkeling: EUR 1.500 opleidingsbudget, Salesforce/Azure/Prince2 certificeringen, 6 dagen studieverlof, (3) dagelijks werk: 20+12 verlofdagen, telewerk 3 dagen/week, performance review september-november met 0-10% salarisverhoging, (4) vertrek: opzegperiode volgens Belgisch recht, exitgesprek, kennisoverdracht, concurrentiebeding 12 maanden met 50% compensatie, uitbetaling resterende vakantie. Antwoord dat slechts 1-2 fasen dekt = significant deduction.",
+    "tags": [
+      "employee-lifecycle",
+      "HR",
+      "synthesis",
+      "multi-document"
+    ],
+    "expected_agents": [
+      "graph"
+    ]
+  }
+]
